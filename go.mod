@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/gofiber/fiber/v3 v3.8.0
-	github.com/paul-norman/go-template-manager v0.2.0
+	github.com/paul-norman/go-template-manager v0.3.0
 )
 
 require (
